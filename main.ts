@@ -312,7 +312,7 @@ drawColumn(rightStories, 544, 448, 468);
 
 // Markets and data band.
 fillRect(32, 824, 960, 48, BAND);
-drawTextCentred("MARKETS & DATA - US CORE PCE 3.2% - GDP 3.4% - KOSPI -6.2%", 840, 2, LIGHT);
+drawTextCentred("MARKETS & DATA - US CORE PCE 3.3% - GDP 4.3% - KOSPI -6.2%", 840, 2, LIGHT);
 
 // In brief.
 drawText("IN BRIEF", 32, 892, 2, RED);
